@@ -1,0 +1,11 @@
+{
+    "request_id": "c51c18a9-c57f-4699-925b-1fc1d382bf87",
+    "created_at": "2026-03-29T16:36:58.271705Z",
+    "result": {
+        "model": "nvidia/parakeet-tdt-0.6b-v3",
+        "text": "Hello, this is a test audio that I am recording to check whether the API is working properly or not and then we'll make the proper necessary changes and other stuff. I hope the API is working good and nice. I don't know. I'm just gonna check things out. I'm gonna use pratique. I I think I'm gonna use pratique or whatever the model name is. It is way faster, way efficient and uses less resources. So let's hope that this is good enough. Thank you.",
+        "language": null,
+        "source_audio_path": "/home/spreadsheets600/Development/Handy-API/output/uploads/98ca9686-2e70-48d1-a334-234546fdc4fd.mp3",
+        "normalized_audio_path": "/home/spreadsheets600/Development/Handy-API/output/normalized/98ca9686-2e70-48d1-a334-234546fdc4fd.wav"
+    }
+}

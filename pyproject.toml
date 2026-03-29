@@ -1,0 +1,28 @@
+[project]
+name = "handy-api"
+version = "0.1.0"
+description = "API-first ASR model harness inspired by Handy-style local model serving."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "pydantic-settings>=2.4.0",
+  "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+parakeet = [
+  "nemo_toolkit[asr]>=2.4.0",
+]
+dev = [
+  "httpx>=0.27.0",
+  "pytest>=8.3.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
